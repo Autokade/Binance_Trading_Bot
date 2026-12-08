@@ -461,7 +461,3 @@ All Telegram calls are fire-and-forget (daemon threads) — a Telegram outage ne
 Always test thoroughly on Binance Testnet (`USE_TESTNET=true`) before enabling live trading
 
 ---
-
-<div align="center">
-Built with love by samarth and udai
-</div>
